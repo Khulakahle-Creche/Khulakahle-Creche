@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Khulakahle Creche</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: url('https://images.unsplash.com/photo-1600180758890-6b94519a8ba5?auto=format&fit=crop&w=1400&q=60') no-repeat center center/cover;
+    }
+
+    /* dark overlay so text is readable */
+    .overlay {
+      background: rgba(255,255,255,0.92);
+      min-height: 100vh;
+    }
+
+    header {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    section {
+      padding: 20px;
+      margin: 15px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .programs {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1;
+      min-width: 150px;
+      background: #e3f2fd;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .badge {
+      background: #fff3cd;
+      padding: 10px;
+      border-left: 5px solid #ffc107;
+      margin-top: 10px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    button {
+      background: #4CAF50;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #ddd;
+    }
+
+    /* 📊 CHARTS */
+    .chart-box {
+      margin-top: 10px;
+    }
+
+    .bar {
+      background: #eee;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 8px 0;
+    }
+
+    .bar-fill {
+      height: 20px;
+      background: #4CAF50;
+      text-align: right;
+      color: white;
+      padding-right: 8px;
+      font-size: 12px;
+      line-height: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+  <header>
+    <h1>Khulakahle Creche</h1>
+    <p>Nurturing young minds for a brighter future</p>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>
+      Khulakahle Creche is a registered nonprofit organisation dedicated to providing
+      a safe, loving, and educational environment for children aged 0–6 years.
+    </p>
+
+    <div class="badge">
+      Registered NPO<br>
+      PBO Number: 930054706
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Programs</h2>
+    <div class="programs">
+      <div class="card">Infants Care</div>
+      <div class="card">Toddler Development</div>
+      <div class="card">Pre-School Learning</div>
+    </div>
+  </section>
+
+  <!-- 📊 CHART SECTION -->
+  <section>
+    <h2>Child Development Progress</h2>
+
+    <div class="chart-box">
+      <p>Language Skills</p>
+      <div class="bar">
+        <div class="bar-fill" style="width: 80%;">80%</div>
+      </div>
+
+      <p>Social Skills</p>
+      <div class="bar">
+        <div class="bar-fill" style="width: 90%;">90%</div>
+      </div>
+
+      <p>Creativity</p>
+      <div class="bar">
+        <div class="bar-fill" style="width: 75%;">75%</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact Us</h2>
+    <p>📍 Durban, Umzinyathi, South Africa</p>
+    <p>📞 061 079 3500</p>
+
+    <button onclick="alert('Thank you! We will contact you soon.')">
+      Enroll Now
+    </button>
+  </section>
+
+  <footer>
+    <p>© 2026 Khulakahle Creche | NPO & PBO Registered</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
